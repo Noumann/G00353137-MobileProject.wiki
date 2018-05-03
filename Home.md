@@ -17,7 +17,7 @@
 #### This page holds all the information about the fighters where it displays all the information along with the pictures of the fighter 
 ![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/FightersPage.PNG) ![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/fighter.PNG)
 
-#### If user search the fighter in the bar it will search the information of the fighter from the database and display in along with the picture.
+#### If user search the fighter in the bar it will search the information of the fighter from the database and display in along with the picture.(Extra Stuff)
 ![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/searchBar.PNG)
 
 
@@ -26,7 +26,7 @@
 #### This page has a button which open the camera.
 ![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/Camera.PNG)
 #### If camera is opened by the user and picture was clicked it will save the picture right underneath the button.
-#### Here is a screen shot of the this.
+#### Here is a screen shot of the this.(Extra Stuff)
 ![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/cameraShot.png)
 
 # Settings
