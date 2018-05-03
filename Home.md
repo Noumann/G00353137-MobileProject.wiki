@@ -28,3 +28,8 @@
 #### If camera is opened by the user and picture was clicked it will save the picture right underneath the button.
 #### Here is a screen shot of the this.
 ![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/cameraShot.png)
+
+# Settings
+#### Settings page has input bar and a Button where user input their name and name is then saved in the storage and every time they run the app there name is up there on the Home page.
+
+![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/NameSettings.PNG)
