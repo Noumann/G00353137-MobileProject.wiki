@@ -7,3 +7,11 @@
 3. Settings Page
 
 #### If User click any of the buttons that will brig the user the corresponding page
+## This is the screen shot of the Home page
+![](https://github.com/Noumann/G00353137-MobileProject/blob/master/src/assets/projecyScreenShots/homePage.PNG)
+
+
+
+
+# Fighter Page
+#### This page holds all the information about the fighters where it displays all the information along with the pictures of the fighter 
